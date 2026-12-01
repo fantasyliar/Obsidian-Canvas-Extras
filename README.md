@@ -1,3 +1,4 @@
+100% ai 生成
 # Canvas Extras
 
 Obsidian 桌面版 Canvas 增强插件。选中一个节点后按 Alt + 方向键，即可在对应方向创建并连接文本卡片。向左创建父节点，其余方向创建子节点。重复创建会顺时针避让同一直接关系下的节点。按住 Ctrl 和鼠标中键上下拖动可以缩放画布。
@@ -17,4 +18,4 @@ Obsidian 桌面版 Canvas 增强插件。选中一个节点后按 Alt + 方向�
 | src/resize.ts、src/neighbors.ts | 卡片尺寸、编辑器样式和相邻节点移动 |
 | src/settings.ts | 配置读取、验证与设置页 |
 
-自动调节功能沿用 Canvas Help 1.3.10 的行为。尺寸与相邻节点处理参考了 [Quorafind 的 Node Auto Resize](https://github.com/quorafind/Obsidian-Node-Auto-Resize)。
+自动调节功能沿用 Canvas Help 1.3.10 的行为。自动调整卡片尺寸参考了 [Quorafind 的 Node Auto Resize](https://github.com/quorafind/Obsidian-Node-Auto-Resize)。
