@@ -1,7 +1,7 @@
 {
-	"name": "obsidian-sample-plugin",
-	"version": "1.0.0",
-	"description": "This is a sample plugin for Obsidian (https://obsidian.md)",
+	"name": "obsidian-canvas-extras",
+	"version": "1.3.11",
+	"description": "Create connected canvas cards, zoom with a middle-button drag, and automatically fit text cards.",
 	"main": "main.js",
 	"type": "module",
 	"scripts": {
@@ -22,6 +22,8 @@
 		"jiti": "^2.6.1",
 		"obsidian": "latest",
 		"typescript": "^5.8.3",
-		"typescript-eslint": "^8.59.1"
+		"typescript-eslint": "^8.59.1",
+		"@codemirror/state": "6.5.0",
+		"@codemirror/view": "6.38.6"
 	}
 }
